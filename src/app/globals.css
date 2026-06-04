@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/*
+  Palette derived from the reference design spec:
+    --black-hsl: 60, 3.45%, 17.06%   -> "ink" (dark olive charcoal)
+    --white-hsl: 41.54, 23.64%, 89.22% -> "cream" (site background)
+    --accent-hsl: 176.9, 28.16%, 59.61% -> muted teal
+    --darkAccent-hsl: 211.46, 49.76%, 40.59% -> blue
+*/
+@theme {
+  --color-cream: hsl(41.5 23.6% 89.2%);
+  --color-cream-deep: hsl(41 19% 83%);
+  --color-ink: hsl(60 3.4% 17%);
+  --color-ink-soft: hsl(60 3% 23%);
+  --color-ink-line: hsl(60 3% 30%);
+  --color-accent: hsl(176.9 28.2% 59.6%);
+  --color-accent-deep: hsl(176.9 30% 42%);
+  --color-blue: hsl(211.5 49.8% 40.6%);
+  --color-muted: hsl(60 3% 42%);
+  --color-muted-light: hsl(41 12% 70%);
+
+  --font-sans: var(--font-hanken), ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+
+  --tracking-tightish: -0.01em;
+}
+
+:root {
+  --base-font-size: 16px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+html,
+body {
+  font-size: var(--base-font-size);
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: var(--tracking-tightish);
+}
+
+::selection {
+  background-color: var(--color-accent);
+  color: var(--color-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

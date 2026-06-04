@@ -1,0 +1,272 @@
+- generic [ref=e2]:
+  - banner:
+    - generic [ref=e3]:
+      - link "Skip to Content" [ref=e4] [cursor=pointer]:
+        - /url: "#page"
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "Anthony Saltarelli" [ref=e11] [cursor=pointer]:
+            - /url: /
+          - navigation [ref=e14]:
+            - button "Work" [ref=e16] [cursor=pointer]:
+              - generic [ref=e17]: Work
+            - button "Side Projects" [ref=e19] [cursor=pointer]:
+              - generic [ref=e20]: Side Projects
+            - button "Case Studies" [ref=e22] [cursor=pointer]:
+              - generic [ref=e23]: Case Studies
+            - link "Product Careerlyst" [ref=e25] [cursor=pointer]:
+              - /url: https://www.productcareerlyst.com?utm_medium=website&utm_source=anthonysaltarelli.com&utm_content=portfolio_navigation
+            - link "Contact" [ref=e27] [cursor=pointer]:
+              - /url: /contact
+        - generic [ref=e29]:
+          - link "LinkedIn" [ref=e30] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/anthonysaltarelli/
+            - img [ref=e31]
+          - link "YouTube" [ref=e33] [cursor=pointer]:
+            - /url: https://www.youtube.com/@ProductManagerAnthony
+            - img [ref=e34]
+          - link "Medium" [ref=e36] [cursor=pointer]:
+            - /url: https://medium.com/@anthony.saltarelli
+            - img [ref=e37]
+          - link "Instagram" [ref=e39] [cursor=pointer]:
+            - /url: https://instagram.com/anth_eats_nyc
+            - img [ref=e40]
+          - link "TikTok" [ref=e42] [cursor=pointer]:
+            - /url: https://tiktok.com/@productmanageranthony
+            - img [ref=e43]
+  - main [ref=e45]:
+    - article [ref=e46]:
+      - generic [ref=e52]:
+        - heading "👋 I’m Anthony, a Product Manager obsessed with design, user experience, and growth." [level=2] [ref=e67]:
+          - text: 👋 I’m Anthony, a
+          - emphasis [ref=e69]: Product Manager
+          - text: obsessed with design, user experience, and growth.
+        - separator [ref=e73]
+        - generic [ref=e78]:
+          - heading "MY EXPERIENCE" [level=4] [ref=e79]
+          - paragraph [ref=e80]:
+            - link "Grow Therapy" [ref=e81] [cursor=pointer]:
+              - /url: /grow-therapy
+            - text: → Senior Product Manager (2022 — Present)
+          - paragraph [ref=e82]:
+            - link "SageSpot" [ref=e83] [cursor=pointer]:
+              - /url: /sagespot
+            - text: → Lead Product Manager (2022)
+          - paragraph [ref=e84]:
+            - link "Squarespace" [ref=e85] [cursor=pointer]:
+              - /url: /squarespace
+            - text: → Senior Product Manager (2021)
+            - link "Squarespace" [ref=e86] [cursor=pointer]:
+              - /url: /squarespace
+            - text: → Product Manager (2020)
+          - paragraph [ref=e87]:
+            - link "SeatGeek" [ref=e88] [cursor=pointer]:
+              - /url: /seatgeek
+            - text: → Associate Product Manager (2018 — 2020)
+        - navigation [ref=e94]:
+          - link "LinkedIn" [ref=e95] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/anthonysaltarelli/
+            - img [ref=e97]
+          - link "YouTube" [ref=e100] [cursor=pointer]:
+            - /url: https://www.youtube.com/@ProductManagerAnthony
+            - img [ref=e102]
+          - link "Medium" [ref=e105] [cursor=pointer]:
+            - /url: https://medium.com/@anthony.saltarelli
+            - img [ref=e107]
+          - link "Instagram" [ref=e110] [cursor=pointer]:
+            - /url: https://instagram.com/anth_eats_nyc
+            - img [ref=e112]
+          - link "TikTok" [ref=e115] [cursor=pointer]:
+            - /url: https://tiktok.com/@productmanageranthony
+            - img [ref=e117]
+      - generic [ref=e125]:
+        - heading "Need help landing a PM offer?" [level=1] [ref=e131]
+        - generic [ref=e134]:
+          - paragraph [ref=e137]:
+            - text: I work 1:1 with aspiring PMs to stand out in the application process, nail their PM interviews, and ultimately get 6-figure offers. Interested in working with me? Check out
+            - link "Product Careerlyst" [ref=e139] [cursor=pointer]:
+              - /url: https://www.productcareerlyst.com?utm_medium=website&utm_source=anthonysaltarelli.com&utm_content=need_help_inline_link
+            - text: .
+          - generic:
+            - img
+        - link [ref=e147] [cursor=pointer]:
+          - /url: https://www.productcareerlyst.com?utm_medium=website&utm_source=anthonysaltarelli.com&utm_content=need_help_video
+        - link "Learn more" [ref=e153] [cursor=pointer]:
+          - /url: https://www.productcareerlyst.com?utm_medium=website&utm_source=anthonysaltarelli.com&utm_content=need_help_button
+      - generic [ref=e159]:
+        - heading "About me" [level=1] [ref=e167]
+        - generic [ref=e179]:
+          - generic [ref=e181]:
+            - paragraph [ref=e182]: I majored in Computer Science at the College of the Holy Cross in Worcester, MA. During my time there, I developed and launched three iPhone apps with over 15,000 downloads. Launching these three apps is what initially sparked my interest in Product.
+            - paragraph [ref=e183]:
+              - text: After college, I became a Product Manager passionate about user experience, design, analytics, and growth. I led the native iOS and Android teams at
+              - link "SeatGeek" [ref=e185] [cursor=pointer]:
+                - /url: /seatgeek
+              - text: ", helping live event fans experience more. I worked on the Scheduling product at"
+              - link "Squarespace" [ref=e187] [cursor=pointer]:
+                - /url: /squarespace
+              - text: ", helping small business owners book more paid appointments. And I was the Lead PM at"
+              - link "SageSpot" [ref=e189] [cursor=pointer]:
+                - /url: /sagespot
+              - text: ", helping creators earn recurring revenue."
+            - paragraph [ref=e190]:
+              - text: I’m now a Senior Product Manager at
+              - link "Grow Therapy" [ref=e192] [cursor=pointer]:
+                - /url: /grow-therapy
+              - text: ", a mental health tech startup focused on expanding access and affordability of mental health care."
+            - paragraph [ref=e193]: My goal as a Product Manager is to always work on interesting challenges that, if solved, can have a huge impact on the world.
+            - paragraph [ref=e194]:
+              - text: In 2023 I started a
+              - link "YouTube channel" [ref=e196] [cursor=pointer]:
+                - /url: https://www.youtube.com/@ProductManagerAnthony
+              - text: about product management and the tech industry. I aim to help people transition into product management roles by sharing what I’ve learned over the years. Expect to find videos about the product management role, tech industry trends, and career advice.
+            - paragraph [ref=e197]:
+              - text: Outside of Product Management and Tech, I would consider myself an amateur, but aspiring professional, food photographer. Check out some of my favorite dishes on my
+              - link "food Instagram" [ref=e199] [cursor=pointer]:
+                - /url: https://www.instagram.com/anth_eats_nyc/
+              - text: "!"
+            - paragraph [ref=e200]:
+              - text: Interested in chatting?
+              - link "Reach out" [ref=e201] [cursor=pointer]:
+                - /url: /contact
+              - text: "!"
+          - generic:
+            - img
+          - generic:
+            - img
+          - generic:
+            - img
+          - generic:
+            - img
+          - generic:
+            - img
+          - generic:
+            - img
+      - generic [ref=e207]:
+        - heading "My Work" [level=1] [ref=e215]
+        - heading "Grow Therapy" [level=3] [ref=e221]
+        - link [ref=e229] [cursor=pointer]:
+          - /url: /grow-therapy
+        - paragraph [ref=e236]: Currently a Senior PM at Grow Therapy, a mental health startup focused on increasing access and affordability of therapy.
+        - link "View Projects" [ref=e241] [cursor=pointer]:
+          - /url: /grow-therapy
+        - heading "SageSpot" [level=3] [ref=e247]
+        - link [ref=e255] [cursor=pointer]:
+          - /url: /sagespot
+        - paragraph [ref=e262]: At SageSpot, I was the Lead PM helping creators build communities to engage with their passionate followers and earn recurring revenue.
+        - link "View Projects" [ref=e267] [cursor=pointer]:
+          - /url: /sagespot
+        - heading "Squarespace" [level=3] [ref=e273]
+        - link [ref=e281] [cursor=pointer]:
+          - /url: /squarespace
+        - paragraph [ref=e288]: At Squarespace, I was a Senior PM on the Scheduling team, helping small business owners book appointments and earn revenue.
+        - link "View Projects" [ref=e293] [cursor=pointer]:
+          - /url: /squarespace
+        - heading "SeatGeek" [level=3] [ref=e299]
+        - link [ref=e307] [cursor=pointer]:
+          - /url: /seatgeek
+        - paragraph [ref=e314]: At SeatGeek, I was the PM for the iOS and Android teams. I worked on 40+ consumer features in the native apps, helping live-event fans find tickets.
+        - link "View Projects" [ref=e319] [cursor=pointer]:
+          - /url: /seatgeek
+      - generic [ref=e325]:
+        - heading "Side Projects" [level=1] [ref=e333]
+        - generic [ref=e340]:
+          - link:
+            - /url: https://firstrespondershub.com/
+        - heading "FirstRespondersHub" [level=3] [ref=e347]
+        - paragraph [ref=e353]: FirstRespondersHub is a platform designed to connect students and first responder training organizations.
+        - link "View Project" [ref=e358] [cursor=pointer]:
+          - /url: https://firstrespondershub.com/
+        - heading "Braise" [level=3] [ref=e364]
+        - link [ref=e372] [cursor=pointer]:
+          - /url: /braise
+        - paragraph [ref=e379]: Braise was a food discovery app that helped users in New York City find new restaurants to add to their list.
+        - link "View Project" [ref=e384] [cursor=pointer]:
+          - /url: /braise
+        - heading "Chin Up!" [level=3] [ref=e390]
+        - paragraph [ref=e405]: Chin Up! was a positive social media app where users could select a community and started posting anonymous compliments.
+        - link "View Project" [ref=e410] [cursor=pointer]:
+          - /url: /chin-up
+        - heading "Networking Assistant" [level=3] [ref=e416]
+        - paragraph [ref=e431]: The Networking Assistant was an app that helped users organize their contacts and follow-ups while networking.
+        - link "View Project" [ref=e436] [cursor=pointer]:
+          - /url: /the-networking-assistant
+        - heading "Stand Up For Change" [level=3] [ref=e442]
+        - paragraph [ref=e457]: Stand Up For Change was an app that empowered people in the U.S. to get more involved in local and national politics.
+        - link "View Project" [ref=e462] [cursor=pointer]:
+          - /url: /stand-up-for-change
+      - generic [ref=e468]:
+        - heading "Case Studies" [level=1] [ref=e476]
+        - heading "Uber Eats" [level=3] [ref=e482]
+        - link [ref=e490] [cursor=pointer]:
+          - /url: /uber-eats
+        - paragraph [ref=e497]:
+          - text: Bringing the magic of Uber to traditional
+          - text: Packaged Meals.
+        - link "View Case Study" [ref=e502] [cursor=pointer]:
+          - /url: /uber-eats
+        - heading "PayPal" [level=3] [ref=e508]
+        - paragraph [ref=e523]: Adding Universal Search to the PayPal mobile app.
+        - link "View Case Study" [ref=e528] [cursor=pointer]:
+          - /url: /paypal
+        - heading "Hopper" [level=3] [ref=e534]
+        - paragraph [ref=e549]: Trip Recommendations based on where your friends travel to.
+        - link "Coming Soon" [ref=e554] [cursor=pointer]:
+          - /url: ""
+  - contentinfo [ref=e555]:
+    - generic [ref=e561]:
+      - heading "Anthony Saltarelli" [level=3] [ref=e567]
+      - navigation [ref=e573]:
+        - link "LinkedIn" [ref=e574] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/anthonysaltarelli/
+          - img [ref=e576]
+        - link "YouTube" [ref=e579] [cursor=pointer]:
+          - /url: https://www.youtube.com/@ProductManagerAnthony
+          - img [ref=e581]
+        - link "Medium" [ref=e584] [cursor=pointer]:
+          - /url: https://medium.com/@anthony.saltarelli
+          - img [ref=e586]
+        - link "Instagram" [ref=e589] [cursor=pointer]:
+          - /url: https://instagram.com/anth_eats_nyc
+          - img [ref=e591]
+        - link "TikTok" [ref=e594] [cursor=pointer]:
+          - /url: https://tiktok.com/@productmanageranthony
+          - img [ref=e596]
+      - generic [ref=e603]:
+        - paragraph [ref=e604]:
+          - strong [ref=e606]: My Work
+        - paragraph [ref=e607]:
+          - link "Grow Therapy" [ref=e608] [cursor=pointer]:
+            - /url: /grow-therapy
+          - link "SageSpot" [ref=e609] [cursor=pointer]:
+            - /url: /sagespot
+          - link "Squarespace" [ref=e610] [cursor=pointer]:
+            - /url: /squarespace
+          - link "SeatGeek" [ref=e611] [cursor=pointer]:
+            - /url: /seatgeek
+      - paragraph [ref=e617]:
+        - strong [ref=e619]: Work With Me
+        - link "Contact Me" [ref=e620] [cursor=pointer]:
+          - /url: /contact
+        - link "Product Careerlyst" [ref=e621] [cursor=pointer]:
+          - /url: https://www.productcareerlyst.com?utm_medium=website&utm_source=anthonysaltarelli.com&utm_content=footer
+      - generic [ref=e626]:
+        - paragraph [ref=e627]:
+          - strong [ref=e629]: Side Projects
+        - paragraph [ref=e630]:
+          - link "Braise" [ref=e631] [cursor=pointer]:
+            - /url: /braise
+          - link "Chin Up!" [ref=e632] [cursor=pointer]:
+            - /url: /chin-up
+          - link "Networking Assistant" [ref=e633] [cursor=pointer]:
+            - /url: /the-networking-assistant
+          - link "Stand Up For Change" [ref=e634] [cursor=pointer]:
+            - /url: /stand-up-for-change
+      - generic [ref=e639]:
+        - paragraph [ref=e640]:
+          - strong [ref=e642]: Case Studies
+        - paragraph [ref=e643]:
+          - link "Uber Eats" [ref=e644] [cursor=pointer]:
+            - /url: /uber-eats
+          - link "PayPal" [ref=e645] [cursor=pointer]:
+            - /url: /paypal

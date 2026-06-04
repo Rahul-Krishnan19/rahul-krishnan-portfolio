@@ -1,0 +1,158 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - link "C h a n g M o u" [ref=e3] [cursor=pointer]:
+      - /url: "#"
+      - generic [ref=e4]: C
+      - generic [ref=e5]: h
+      - generic [ref=e6]: a
+      - generic [ref=e7]: "n"
+      - generic [ref=e8]: g
+      - generic [ref=e10]: M
+      - generic [ref=e11]: o
+      - generic [ref=e12]: u
+    - generic [ref=e13]:
+      - link "Work" [ref=e14] [cursor=pointer]:
+        - /url: index.html
+      - link "Play" [ref=e15] [cursor=pointer]:
+        - /url: play.html
+      - link "About" [ref=e16] [cursor=pointer]:
+        - /url: about.html
+      - link "Resume" [ref=e17] [cursor=pointer]:
+        - /url: https://drive.google.com/file/d/1z-tqSdPhGxQ3G0n6LHwy1gbi5O1VscmQ/view?usp=sharing
+      - link "Get in touch" [ref=e18] [cursor=pointer]:
+        - /url: mailto:changmou627627@gmail.com
+  - generic [ref=e20]:
+    - heading "A I - f K r k m u" [level=1] [ref=e21]:
+      - generic [ref=e23]:
+        - generic [ref=e24]: A
+        - generic [ref=e25]: I
+        - generic [ref=e26]: "-"
+        - generic [ref=e27]: f
+        - generic [ref=e28]: K
+        - generic [ref=e29]: r
+        - generic [ref=e30]: k
+        - generic [ref=e31]: m
+        - generic [ref=e32]: u
+    - paragraph [ref=e69]: Building intuitive products across SaaS, emerging tech, and social impact. iF & Red Dot Award winner with 3.5+ years turning research into real outcomes.
+    - generic [ref=e70]: Open to new opportunities
+  - generic [ref=e72]:
+    - generic [ref=e74]: Selected Work
+    - generic [ref=e76]:
+      - link "Coffee Chat Litespace Coffee Chat 2023 AI powered coffee chat for intentional, pressure free pairings across hybrid teams. 63% opt in, 200+ chats in month one B2B SaaS Dashboard Shipped" [ref=e77] [cursor=pointer]:
+        - /url: coffee.html
+        - img "Coffee Chat" [ref=e79]
+        - generic [ref=e81]:
+          - generic [ref=e82]:
+            - heading "Litespace Coffee Chat" [level=3] [ref=e83]
+            - generic [ref=e84]: "2023"
+          - paragraph [ref=e85]: AI powered coffee chat for intentional, pressure free pairings across hybrid teams. 63% opt in, 200+ chats in month one
+          - generic [ref=e86]:
+            - generic [ref=e87]: B2B SaaS
+            - generic [ref=e88]: Dashboard
+            - generic [ref=e89]: Shipped
+      - link "iF Design Award Red Dot Award NY Product Design Award Silver 2025 European Product Design Award PollenNav PollenNav 2025 Award winning pollen navigation app providing street level guidance for safer city travel Health Mobile App Award Winner" [ref=e90] [cursor=pointer]:
+        - /url: pollen.html
+        - generic [ref=e91]:
+          - generic [ref=e92]:
+            - img "iF Design Award" [ref=e93]
+            - img "Red Dot Award" [ref=e94]
+            - img "NY Product Design Award Silver 2025" [ref=e95]
+            - img "European Product Design Award" [ref=e96]
+          - img "PollenNav" [ref=e97]
+        - generic [ref=e99]:
+          - generic [ref=e100]:
+            - heading "PollenNav" [level=3] [ref=e101]
+            - generic [ref=e102]: "2025"
+          - paragraph [ref=e103]: Award winning pollen navigation app providing street level guidance for safer city travel
+          - generic [ref=e104]:
+            - generic [ref=e105]: Health
+            - generic [ref=e106]: Mobile App
+            - generic [ref=e107]: Award Winner
+      - link "UNICEF NOVA cover UNICEF NOVA 2025 AR navigation system for children that balances independence and parental reassurance Kids AR Wearable Speculative Design" [ref=e108] [cursor=pointer]:
+        - /url: nova.html
+        - img "UNICEF NOVA cover" [ref=e110]
+        - generic [ref=e112]:
+          - generic [ref=e113]:
+            - heading "UNICEF NOVA" [level=3] [ref=e114]
+            - generic [ref=e115]: "2025"
+          - paragraph [ref=e116]: AR navigation system for children that balances independence and parental reassurance
+          - generic [ref=e117]:
+            - generic [ref=e118]: Kids
+            - generic [ref=e119]: AR Wearable
+            - generic [ref=e120]: Speculative Design
+      - link "NY Product Design Award Silver 2026 StoryBloom StoryBloom 2026 Award winning bedtime app that turns how today felt into an illustrated story for kids ages 3 to 8 Wellness Mobile App Award Winner" [ref=e121] [cursor=pointer]:
+        - /url: https://www.storybloom.tech/app
+        - generic [ref=e122]:
+          - img "NY Product Design Award Silver 2026" [ref=e124]
+          - img "StoryBloom" [ref=e125]
+        - generic [ref=e127]:
+          - generic [ref=e128]:
+            - heading "StoryBloom" [level=3] [ref=e129]
+            - generic [ref=e130]: "2026"
+          - paragraph [ref=e131]: Award winning bedtime app that turns how today felt into an illustrated story for kids ages 3 to 8
+          - generic [ref=e132]:
+            - generic [ref=e133]: Wellness
+            - generic [ref=e134]: Mobile App
+            - generic [ref=e135]: Award Winner
+      - link "TickerPulse TickerPulse 2025 AI powered platform that monitors real time news sentiment to deliver explainable, actionable alerts for traders Fintech Dashboard Shipped" [ref=e136] [cursor=pointer]:
+        - /url: ticker.html
+        - img "TickerPulse" [ref=e138]
+        - generic [ref=e140]:
+          - generic [ref=e141]:
+            - heading "TickerPulse" [level=3] [ref=e142]
+            - generic [ref=e143]: "2025"
+          - paragraph [ref=e144]: AI powered platform that monitors real time news sentiment to deliver explainable, actionable alerts for traders
+          - generic [ref=e145]:
+            - generic [ref=e146]: Fintech
+            - generic [ref=e147]: Dashboard
+            - generic [ref=e148]: Shipped
+      - link "Homewise Homewise 2026 AI command center for homeowners. Matches verified contractors, compares quotes, and manages repairs from one workspace. Home Services Dashboard" [ref=e149] [cursor=pointer]:
+        - /url: https://homewise-rust.vercel.app/
+        - img "Homewise" [ref=e151]
+        - generic [ref=e153]:
+          - generic [ref=e154]:
+            - heading "Homewise" [level=3] [ref=e155]
+            - generic [ref=e156]: "2026"
+          - paragraph [ref=e157]: AI command center for homeowners. Matches verified contractors, compares quotes, and manages repairs from one workspace.
+          - generic [ref=e158]:
+            - generic [ref=e159]: Home Services
+            - generic [ref=e160]: Dashboard
+  - generic [ref=e161]:
+    - generic [ref=e162]: Like
+    - generic [ref=e163]: what
+    - generic [ref=e164]: you
+    - generic [ref=e165]: see?
+  - contentinfo [ref=e166]:
+    - generic [ref=e167]:
+      - link "S a y h e l l o":
+        - /url: mailto:changmou627627@gmail.com
+        - generic [ref=e168] [cursor=pointer]: S
+        - generic [ref=e169] [cursor=pointer]: a
+        - generic [ref=e170] [cursor=pointer]: "y"
+        - generic [ref=e171] [cursor=pointer]: h
+        - generic [ref=e172] [cursor=pointer]: e
+        - generic [ref=e173] [cursor=pointer]: l
+        - generic [ref=e174] [cursor=pointer]: l
+        - generic [ref=e175] [cursor=pointer]: o
+    - generic [ref=e176]:
+      - paragraph [ref=e177]: © 2026 Chang Mou · Built with Claude Code
+      - generic [ref=e178]:
+        - link "LinkedIn ↗" [ref=e179] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/chang-mou/
+          - text: LinkedIn
+          - generic [ref=e180]: ↗
+        - link "Email ↗" [ref=e181] [cursor=pointer]:
+          - /url: mailto:changmou627627@gmail.com
+          - text: Email
+          - generic [ref=e182]: ↗
+        - link "Resume ↗" [ref=e183] [cursor=pointer]:
+          - /url: https://drive.google.com/file/d/1z-tqSdPhGxQ3G0n6LHwy1gbi5O1VscmQ/view?usp=sharing
+          - text: Resume
+          - generic [ref=e184]: ↗
+        - link "X ↗" [ref=e185] [cursor=pointer]:
+          - /url: https://x.com/changmou627
+          - text: X
+          - generic [ref=e186]: ↗
+  - generic: Hey, I'm Chang's AI. Ask me anything.
+  - button "Ask AI" [ref=e187] [cursor=pointer]:
+    - img [ref=e188]

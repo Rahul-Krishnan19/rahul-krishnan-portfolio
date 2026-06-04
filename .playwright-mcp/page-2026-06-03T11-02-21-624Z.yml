@@ -1,0 +1,105 @@
+- generic [ref=e2]:
+  - banner:
+    - generic [ref=e3]:
+      - link "Skip to Content" [ref=e4] [cursor=pointer]:
+        - /url: "#page"
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "Anthony Saltarelli" [ref=e11] [cursor=pointer]:
+            - /url: /
+          - navigation [ref=e14]:
+            - button "Work" [ref=e16] [cursor=pointer]:
+              - generic [ref=e17]: Work
+            - button "Side Projects" [ref=e19] [cursor=pointer]:
+              - generic [ref=e20]: Side Projects
+            - button "Case Studies" [ref=e22] [cursor=pointer]:
+              - generic [ref=e23]: Case Studies
+            - link "Product Careerlyst" [ref=e25] [cursor=pointer]:
+              - /url: https://www.productcareerlyst.com?utm_medium=website&utm_source=anthonysaltarelli.com&utm_content=portfolio_navigation
+            - link "Contact" [ref=e27] [cursor=pointer]:
+              - /url: /contact
+        - generic [ref=e29]:
+          - link "LinkedIn" [ref=e30] [cursor=pointer]:
+            - /url: https://www.linkedin.com/in/anthonysaltarelli/
+            - img [ref=e31]
+          - link "YouTube" [ref=e33] [cursor=pointer]:
+            - /url: https://www.youtube.com/@ProductManagerAnthony
+            - img [ref=e34]
+          - link "Medium" [ref=e36] [cursor=pointer]:
+            - /url: https://medium.com/@anthony.saltarelli
+            - img [ref=e37]
+          - link "Instagram" [ref=e39] [cursor=pointer]:
+            - /url: https://instagram.com/anth_eats_nyc
+            - img [ref=e40]
+          - link "TikTok" [ref=e42] [cursor=pointer]:
+            - /url: https://tiktok.com/@productmanageranthony
+            - img [ref=e43]
+  - main [ref=e45]:
+    - article [ref=e46]:
+      - generic [ref=e52]:
+        - paragraph [ref=e76]: 2022 — Present
+        - heading "Grow Therapy" [level=1] [ref=e82]
+        - paragraph [ref=e88]: I’m currently a Senior PM at Grow on the Billing team.
+      - generic [ref=e94]:
+        - heading "Your Upcoming Payment" [level=1] [ref=e100]
+        - paragraph [ref=e106]:
+          - text: Health insurance is confusing. In this feature, we aimed to demystify common insurance terms like
+          - emphasis [ref=e107]: Deductible, Copay, and Coinsurance
+          - text: and present the breakdown of fees in a simple way.
+  - contentinfo [ref=e124]:
+    - generic [ref=e130]:
+      - heading "Anthony Saltarelli" [level=3] [ref=e136]
+      - navigation [ref=e142]:
+        - link "LinkedIn" [ref=e143] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/anthonysaltarelli/
+          - img [ref=e145]
+        - link "YouTube" [ref=e148] [cursor=pointer]:
+          - /url: https://www.youtube.com/@ProductManagerAnthony
+          - img [ref=e150]
+        - link "Medium" [ref=e153] [cursor=pointer]:
+          - /url: https://medium.com/@anthony.saltarelli
+          - img [ref=e155]
+        - link "Instagram" [ref=e158] [cursor=pointer]:
+          - /url: https://instagram.com/anth_eats_nyc
+          - img [ref=e160]
+        - link "TikTok" [ref=e163] [cursor=pointer]:
+          - /url: https://tiktok.com/@productmanageranthony
+          - img [ref=e165]
+      - generic [ref=e172]:
+        - paragraph [ref=e173]:
+          - strong [ref=e175]: My Work
+        - paragraph [ref=e176]:
+          - link "Grow Therapy" [ref=e177] [cursor=pointer]:
+            - /url: /grow-therapy
+          - link "SageSpot" [ref=e178] [cursor=pointer]:
+            - /url: /sagespot
+          - link "Squarespace" [ref=e179] [cursor=pointer]:
+            - /url: /squarespace
+          - link "SeatGeek" [ref=e180] [cursor=pointer]:
+            - /url: /seatgeek
+      - paragraph [ref=e186]:
+        - strong [ref=e188]: Work With Me
+        - link "Contact Me" [ref=e189] [cursor=pointer]:
+          - /url: /contact
+        - link "Product Careerlyst" [ref=e190] [cursor=pointer]:
+          - /url: https://www.productcareerlyst.com?utm_medium=website&utm_source=anthonysaltarelli.com&utm_content=footer
+      - generic [ref=e195]:
+        - paragraph [ref=e196]:
+          - strong [ref=e198]: Side Projects
+        - paragraph [ref=e199]:
+          - link "Braise" [ref=e200] [cursor=pointer]:
+            - /url: /braise
+          - link "Chin Up!" [ref=e201] [cursor=pointer]:
+            - /url: /chin-up
+          - link "Networking Assistant" [ref=e202] [cursor=pointer]:
+            - /url: /the-networking-assistant
+          - link "Stand Up For Change" [ref=e203] [cursor=pointer]:
+            - /url: /stand-up-for-change
+      - generic [ref=e208]:
+        - paragraph [ref=e209]:
+          - strong [ref=e211]: Case Studies
+        - paragraph [ref=e212]:
+          - link "Uber Eats" [ref=e213] [cursor=pointer]:
+            - /url: /uber-eats
+          - link "PayPal" [ref=e214] [cursor=pointer]:
+            - /url: /paypal

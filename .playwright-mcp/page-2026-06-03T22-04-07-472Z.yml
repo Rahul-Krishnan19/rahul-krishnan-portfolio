@@ -1,0 +1,202 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Rahul Krishnan" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e5]:
+        - button "Work" [ref=e7]:
+          - text: Work
+          - img [ref=e8]
+        - button "Side Projects" [ref=e11]:
+          - text: Side Projects
+          - img [ref=e12]
+        - button "Case Studies" [ref=e15]:
+          - text: Case Studies
+          - img [ref=e16]
+        - link "Contact" [ref=e18] [cursor=pointer]:
+          - /url: /contact
+        - list [ref=e19]:
+          - listitem [ref=e20]:
+            - link "LinkedIn" [ref=e21] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/rahul-krishnan15/
+              - img [ref=e22]
+          - listitem [ref=e24]:
+            - link "GitHub" [ref=e25] [cursor=pointer]:
+              - /url: https://github.com/Rahul-Krishnan19
+              - img [ref=e26]
+          - listitem [ref=e28]:
+            - link "Medium" [ref=e29] [cursor=pointer]:
+              - /url: https://medium.com/@rahulkrish10
+              - img [ref=e30]
+  - main [ref=e32]:
+    - generic [ref=e33]:
+      - generic [ref=e35]:
+        - generic [ref=e41]: Your photo
+        - generic [ref=e42]:
+          - heading "👋I'm Rahul, a Product Manager obsessed with design, user experience, and growth." [level=1] [ref=e43]:
+            - text: 👋I'm Rahul, a
+            - emphasis [ref=e44]: Product Manager
+            - text: obsessed with design, user experience, and growth.
+          - list [ref=e45]:
+            - listitem [ref=e46]:
+              - link "LinkedIn" [ref=e47] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/rahul-krishnan15/
+                - img [ref=e48]
+            - listitem [ref=e50]:
+              - link "GitHub" [ref=e51] [cursor=pointer]:
+                - /url: https://github.com/Rahul-Krishnan19
+                - img [ref=e52]
+            - listitem [ref=e54]:
+              - link "Medium" [ref=e55] [cursor=pointer]:
+                - /url: https://medium.com/@rahulkrish10
+                - img [ref=e56]
+          - separator [ref=e58]
+          - paragraph [ref=e59]: My experience
+          - list [ref=e60]:
+            - listitem [ref=e61]:
+              - generic [ref=e62]: Dream11
+              - generic [ref=e63]: Product Manager
+              - generic [ref=e64]: (June 2025 — Present)
+            - listitem [ref=e65]:
+              - generic [ref=e66]: CoinSwitch
+              - generic [ref=e67]: Product Manager - 1
+              - generic [ref=e68]: (Jun 2023 — May 2025)
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - heading "Want to build something people love to use?" [level=2] [ref=e73]
+          - paragraph [ref=e74]: I partner with founders and teams to sharpen product strategy, run discovery, and ship the next thing. If that sounds useful, let's talk.
+          - link "Get in touch" [ref=e76] [cursor=pointer]:
+            - /url: /contact
+        - generic [ref=e82]: Intro video
+      - generic [ref=e84]:
+        - generic [ref=e85]:
+          - heading "About me" [level=2] [ref=e86]
+          - paragraph [ref=e87]: I'm a product manager who lives at the intersection of design, data, and storytelling. Over the last several years I've shipped products across consumer and B2B — leading discovery, defining strategy, and partnering closely with engineering and design to take ideas from a rough sketch to something people genuinely love to use. I care about the small details that make an experience feel effortless, and the big bets that move a business forward.
+          - paragraph [ref=e88]:
+            - text: Interested in chatting?
+            - link "Reach out" [ref=e89] [cursor=pointer]:
+              - /url: /contact
+            - text: .
+        - generic [ref=e95]: A photo of you at work
+      - generic [ref=e97]:
+        - heading "My Work" [level=2] [ref=e99]
+        - generic [ref=e100]:
+          - generic [ref=e102]:
+            - img "Dream11" [ref=e104]
+            - heading "Dream11" [level=3] [ref=e106]
+            - paragraph [ref=e107]: Building sports-tech products at India's largest fantasy platform — from AI-powered padel analytics to cricket prediction, and core platform growth.
+            - link "View Project" [ref=e109] [cursor=pointer]:
+              - /url: /dream11
+          - generic [ref=e111]:
+            - img "CoinSwitch" [ref=e113]
+            - heading "CoinSwitch" [level=3] [ref=e115]
+            - paragraph [ref=e116]: Led revenue growth, conversion, retention, and acquisition for India's leading crypto trading platform — shipping features that moved the needle across the full funnel.
+            - link "View Project" [ref=e118] [cursor=pointer]:
+              - /url: /coinswitch
+      - generic [ref=e119]:
+        - generic [ref=e120]:
+          - heading "Side Projects" [level=2] [ref=e121]
+          - paragraph [ref=e122]: Things I build on nights and weekends — shipped experiments, tools I use myself, and ideas worth testing.
+        - generic [ref=e125]:
+          - button "AI Expense Tracker AI Expense Tracker AI Expense Tracker A privacy-first personal finance tool that auto-captures transactions via email parsing and provides AI-driven spending insights — all stored locally on device. View Project" [expanded] [ref=e126] [cursor=pointer]:
+            - img "AI Expense Tracker" [ref=e127]
+            - generic: AI Expense Tracker
+            - generic [ref=e129]:
+              - heading "AI Expense Tracker" [level=3] [ref=e130]
+              - paragraph [ref=e131]: A privacy-first personal finance tool that auto-captures transactions via email parsing and provides AI-driven spending insights — all stored locally on device.
+              - link "View Project" [ref=e132]:
+                - /url: /ai-expense-tracker
+          - button "Tournament Webpage Tournament Webpage Tournament Webpage A user-facing tournament web app for Dream Play showing live schedules, fixtures, match results, leaderboards, and player standings. View Project" [ref=e133] [cursor=pointer]:
+            - img "Tournament Webpage" [ref=e134]
+            - generic: Tournament Webpage
+            - generic:
+              - heading "Tournament Webpage" [level=3]
+              - paragraph: A user-facing tournament web app for Dream Play showing live schedules, fixtures, match results, leaderboards, and player standings.
+              - link "View Project":
+                - /url: /tournament-webpage
+          - 'button "Tournament Admin Panel Tournament Admin Panel Tournament Admin Panel A two-way prototype: an organiser panel for creating and managing tournaments end-to-end, with real-time sync to the Dream Play app for player visibility. View Project" [ref=e136] [cursor=pointer]':
+            - img "Tournament Admin Panel" [ref=e137]
+            - generic: Tournament Admin Panel
+            - generic:
+              - heading "Tournament Admin Panel" [level=3]
+              - paragraph: "A two-way prototype: an organiser panel for creating and managing tournaments end-to-end, with real-time sync to the Dream Play app for player visibility."
+              - link "View Project":
+                - /url: /tournament-admin
+      - generic [ref=e140]:
+        - heading "Case Studies" [level=2] [ref=e142]
+        - generic [ref=e143]:
+          - generic [ref=e145]:
+            - generic [ref=e148]: CoinSwitch Order Flow
+            - heading "CoinSwitch Order Flow" [level=3] [ref=e149]
+            - paragraph [ref=e150]: A deep-dive into the order page redesign that lifted conversion from 53% to 57%.
+            - generic [ref=e152]: Coming soon
+          - generic [ref=e154]:
+            - generic [ref=e157]: DreamPlay Booking UX
+            - heading "DreamPlay Booking UX" [level=3] [ref=e158]
+            - paragraph [ref=e159]: How reducing friction across the court booking flow cut abandonment by ~15%.
+            - generic [ref=e161]: Coming soon
+          - generic [ref=e163]:
+            - generic [ref=e166]: AI Insights at Scale
+            - heading "AI Insights at Scale" [level=3] [ref=e167]
+            - paragraph [ref=e168]: Shipping near real-time AI cricket predictions to millions of users — learnings from Rushline.
+            - generic [ref=e170]: Coming soon
+  - contentinfo [ref=e171]:
+    - generic [ref=e172]:
+      - generic [ref=e173]:
+        - generic [ref=e174]:
+          - link "Rahul Krishnan" [ref=e175] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=e176]: Product Manager — obsessed with design, user experience, and growth.
+          - list [ref=e177]:
+            - listitem [ref=e178]:
+              - link "LinkedIn" [ref=e179] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/rahul-krishnan15/
+                - img [ref=e180]
+            - listitem [ref=e182]:
+              - link "GitHub" [ref=e183] [cursor=pointer]:
+                - /url: https://github.com/Rahul-Krishnan19
+                - img [ref=e184]
+            - listitem [ref=e186]:
+              - link "Medium" [ref=e187] [cursor=pointer]:
+                - /url: https://medium.com/@rahulkrish10
+                - img [ref=e188]
+        - generic [ref=e190]:
+          - paragraph [ref=e191]: Work with me
+          - list [ref=e192]:
+            - listitem [ref=e193]:
+              - link "Contact me" [ref=e194] [cursor=pointer]:
+                - /url: /contact
+        - generic [ref=e195]:
+          - paragraph [ref=e196]: Work
+          - list [ref=e197]:
+            - listitem [ref=e198]:
+              - link "Dream11" [ref=e199] [cursor=pointer]:
+                - /url: /dream11
+            - listitem [ref=e200]:
+              - link "CoinSwitch" [ref=e201] [cursor=pointer]:
+                - /url: /coinswitch
+        - generic [ref=e202]:
+          - paragraph [ref=e203]: Projects
+          - list [ref=e204]:
+            - listitem [ref=e205]:
+              - link "AI Expense Tracker" [ref=e206] [cursor=pointer]:
+                - /url: /ai-expense-tracker
+            - listitem [ref=e207]:
+              - link "Tournament Webpage" [ref=e208] [cursor=pointer]:
+                - /url: /tournament-webpage
+            - listitem [ref=e209]:
+              - link "Tournament Admin Panel" [ref=e210] [cursor=pointer]:
+                - /url: /tournament-admin
+            - listitem [ref=e211]:
+              - link "CoinSwitch Order Flow" [ref=e212] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e213]:
+              - link "DreamPlay Booking UX" [ref=e214] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e215]:
+              - link "AI Insights at Scale" [ref=e216] [cursor=pointer]:
+                - /url: "#"
+      - generic [ref=e217]:
+        - paragraph [ref=e218]: © 2026 Rahul Krishnan. All rights reserved.
+        - paragraph [ref=e219]: Designed & built from scratch.
+  - alert [ref=e220]
